@@ -38,7 +38,7 @@
     "lodash": "4.18.1",
     "lru-cache": "11.5.3",
     "moment": "^2.31.0",
-    "mongodb": "7.5.0",
+    "mongodb": "7.9.0",
     "mysql2": "^3.24.4",
     "nanoid": "^6.0.1",
     "nodemailer": "9.0.3",
